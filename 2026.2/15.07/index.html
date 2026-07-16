@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>galery</title>
+    <style>
+        img {
+            display: block;
+            height: 80vh;
+            border: 1px solid black;
+            border-radius: 10px;
+            width: 400px;
+            height: 400px;
+        }
+        .next{
+            float: right;
+        }
+    </style>
+    <script>
+        let surottor =[
+            "https://cimg3.ibsrv.net/ibimg/hgm/1920x1080-1/100/749/2021-bmw-5-series_100749427.jpg",
+            "https://avatars.mds.yandex.net/i?id=463a460b5ad1ff9f777930a3bd140e15_l-6536283-images-thumbs&n=13 ",
+            "https://avatars.mds.yandex.net/i?id=63dc57461d547675217a283be6637e507a648713-11908978-images-thumbs&n=13",
+        ]
+        document.getElementById("slide").src
+        let aktiv=0
+        function next(){
+            let kaldyk = aktiv %3
+            document.getElementById("slide").src=surottor[kaldyk]
+            aktiv=aktiv+1
+        }
+    </script>
+</head>
+<body>
+    <img alt="сурот" id="slide">
+    <button class="next" onclick="next()">next</button>
+</body>
+</html>
+<!-- https://cimg3.ibsrv.net/ibimg/hgm/1920x1080-1/100/749/2021-bmw-5-series_100749427.jpg-->
+<!-- https://avatars.mds.yandex.net/i?id=463a460b5ad1ff9f777930a3bd140e15_l-6536283-images-thumbs&n=13 -->
+<!-- https://avatars.mds.yandex.net/i?id=63dc57461d547675217a283be6637e507a648713-11908978-images-thumbs&n=13 -->

@@ -1,0 +1,16 @@
+import random
+
+secret = random.randint(1, 100)
+
+print("1ден 100гө чейинки санды тап!")
+
+while True:
+    guess = int(input("Сан киргиз: "))
+
+    if guess < secret:
+        print("Чоңураак санды аракет кыл!")
+    elif guess > secret:
+        print("Кичирээк санды аракет кыл!")
+    else:
+        print("🎉 Куттуктайм! Туура таптың!")
+        break<

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+        }
+        .counteyner{
+            border: 2px solid black;
+            height: 80vh;
+            width: 150px;
+        }
+        .kyz{
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            opacity: 0.3;
+            border-radius: 100%;
+        }
+        .sar{
+            width: 150px;
+            height: 150px;
+            background-color: yellow;
+            opacity: 0.3;
+            border-radius: 100%
+        }
+        .jash{
+            width: 150px;
+            height: 150px;
+            background-color: green;
+            opacity: 0.3;
+            border-radius: 100%
+        }
+        .active{
+            opacity: 1;
+        }
+    </style>
+    <script>
+        let active = 1
+        function svetofor() {
+            active = active + 1;
+            //2-> sa
+            if (active == 2) {
+                document.getElementById("kyz").
+                classList.remove("active")
+                document.getElementById("sar").
+                classList.add("active")
+            }
+            if (active == 3) {
+                document.getElementById("sar").
+                classList.remove("active")
+                document.getElementById("jash").
+                classList.add("active")
+            }
+            if (active == 4) {
+                document.getElementById("jash").
+                classList.remove("active")
+                document.getElementById("kyz").
+                classList.add("active")
+            }
+            
+        }
+    </script>
+
+</head>
+<body>
+    <div class="counteyner">
+        <div class="kyz active" id="kyz"></div>
+        <div class="sar" id="sar"></div>
+        <div class="jash" id="jash"></div>
+    </div>
+    <button onclick="svetofor()">switch</button>
+</body>
+</html>

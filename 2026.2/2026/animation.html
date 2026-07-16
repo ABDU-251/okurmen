@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        @keyframes myanimation {
+            20% {
+                background-color: black;
+                border-radius: 25%;
+            }
+            50%{
+                background-color: blue;
+                border-radius: 50%;
+                rotate: 180deg;
+            }
+            100%{
+                background-color: white;
+                border-radius: 25%;
+            }
+        }
+        .animation{
+            border: 1px solid black;
+            height: 50px;
+            width: 50px;
+            animation-name: myanimation;
+            animation-duration:5s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+            position: fixed;
+        }
+    </style>
+</head>
+<body>
+    <div class="animation">1</div>
+    <h1></h1>
+    <h1></h1>
+    <h1></h1>
+    <h1></h1>
+</body>
+</html>
